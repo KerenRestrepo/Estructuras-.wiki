@@ -1,4 +1,4 @@
-#  *Estructuras*
+
 ###  Definición:
  La estructura (del latín structūra) es la disposición y orden de las partes dentro de un todo.1​ También puede entenderse como un sistema de conceptos coherentes enlazados, cuyo objetivo es precisar la esencia del objeto de estudio.
 ### Ejemplos:
