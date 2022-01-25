@@ -1,4 +1,4 @@
-## **Funciones Según Sus Cargas:**
+# **Funciones Según Sus Cargas**
 ### **Soportar Cargas:**
 Es la principal función de toda estructura ya que las fuerzas o cargas siempre están presentes en la naturaleza: la gravedad, el viento, el oleaje, etc.
 ![](https://www.areatecnologia.com/estructuras/imagenes/estructura-entramada.jpg)
