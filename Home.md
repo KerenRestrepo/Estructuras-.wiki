@@ -1,1 +1,2 @@
-Welcome to the Estructuras- wiki!
+
+![](![](https://i.pinimg.com/originals/da/8e/bc/da8ebc16a30358932f4877c1795b9a1b.jpg))
